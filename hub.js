@@ -31,6 +31,7 @@ const rcptExp = document.getElementById('rcptExp');
 const invite = document.getElementById('invite');
 const sumInput = document.getElementById('sum');
 const status = document.getElementById('status');
+const sendInvite = document.getElementById('sendInvite');
 
 let card = { num: '', exp: '', cvv: '' };
 let who = 'Алина';
@@ -91,8 +92,11 @@ function syncInvite() {
     `срок ${card.exp}, CVV ${card.cvv}`,
     `комментарий: ${commentInput.value.trim() || 'без комментария'}`,
     '',
-    'скинь и пришли скрин'
+    'скинь и пришли скрин перевода'
   ].join('\n');
+
+  const text = invite.textContent;
+  sendInvite.href = `https://t.me/share/url?url=${encodeURIComponent(location.href.split('#')[0])}&text=${encodeURIComponent(text)}`;
 }
 
 document.querySelectorAll('input[name="who"]').forEach((radio) => {
