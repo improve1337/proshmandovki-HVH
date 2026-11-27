@@ -2,7 +2,7 @@
 
 Статический сайт: хаб с двумя визитками и генератор скит-инвайтов. Без сборки, без бэкенда, без зависимостей.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/improve1337/proshmandovki-hvh)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/improve1337/proshmandovki-HVH)
 
 ## Структура
 
@@ -13,7 +13,7 @@
 
 ## Деплой на Vercel
 
-1. Открыть https://vercel.com/new и импортировать репозиторий `improve1337/proshmandovki-hvh`.
+1. Открыть https://vercel.com/new и импортировать репозиторий `improve1337/proshmandovki-HVH`.
 2. Framework Preset: **Other**. Build Command оставить пустым. Output Directory: `./`.
 3. Deploy. Переменные окружения не нужны.
 
