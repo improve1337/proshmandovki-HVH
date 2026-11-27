@@ -2,6 +2,8 @@
 
 Статический сайт: хаб с двумя визитками и генератор скит-инвайтов. Без сборки, без бэкенда, без зависимостей.
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/improve1337/proshmandovki-hvh)
+
 ## Структура
 
 - `/` — выбор: Алина или Алиса
